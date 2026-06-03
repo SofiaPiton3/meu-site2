@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>RSS de Notícias em Cards</title>
+  <style>
+
+    footer {
+      margin-top: 20px;
+      background-color: #87b6dc;
+      color: rgb(73, 110, 147);
+      text-align: center;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 15px;
+      background-color: rgb(235, 235, 235);
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgb(103, 33, 66);
+    }
+
+    .item {
+      background-color: rgb(206, 242, 252);
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .figura{
+      max-width: 200px;
+    }
+
+  </style>
+  <title>Flores e Cores</title>
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 5fr);
+      gap: 12px;
+    }
+
+    .vermelho {
+      background-color: rgb(252, 69, 69);
+      border: 3px solid #851e1e;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .laranja {
+      background-color: rgb(241, 156, 109);
+      border: 3px solid #b85121;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+    
+    .amarelo {
+      background-color: rgb(241, 197, 109);
+      border: 3px solid #b88321;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .verde {
+      background-color: rgb(160, 219, 109);
+      border: 3px solid #628624;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .azul {
+      background-color: rgb(109, 188, 219);
+      border: 3px solid #246486;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .roxo {
+      background-color: rgb(104, 55, 177);
+      border: 3px solid #4b1b6c;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .majenta {
+      background-color: rgb(221, 86, 210);
+      border: 3px solid #872378;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .rosa {
+      background-color: rgb(221, 86, 149);
+      border: 3px solid #872344;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+
+    .branco {
+      background-color: rgb(250, 244, 234);
+      border: 3px solid #d0cab8;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 4px rgba(69, 14, 14, 0.1);
+    }
+    
+    .figura {
+      max-width: 150px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="grid-2">
+    <article class="rosa"><h1 style="color:#872344; font-size: 24px;">Portal de Notícias</h1><p>Uma Página Que Fala Sobre Diferentes Flores</p></article>
+  </div>
+  <div class="grid">
+    <article class="vermelho"><h1 style="color:#851e1e; font-size: 24px;">Flor Lírio-aranha-vermelho</h1><p>
+      É uma planta bulbosa e perene nativa da Ásia, famosa por suas flores exuberantes de atração longas e recurvadas 
+    que lembram patas de aranha. Conhecida no Japão como Higanbana, ela floresce no final do verão ou outono.
+    </p>
+    <img class="figura" src="https://guiadassuculentas.com/wp-content/uploads/2022/02/Lirio-Aranha-Vermelho-Tudo-Sobre-Essa-Planta.jpg" width: 300px;>
+    </article>
+
+    <article class="laranja"><h2 style="color:#57230b; font-size: 24px;">Flor Asakola</h2><p>
+     A Flor de Ashoka(Saraca asoca) é uma árvore sagrada e tropical originária do Sudeste Asiático 
+     (Índia e Sri Lanka). Famosa por sua beleza e perfume, é considerada um símbolo de liberdade da 
+     tristeza e amor no hinduísmo.
+    </p>
+    <img class="figura" src="https://thumbs.dreamstime.com/b/flor-do-rubiaceae-42966631.jpg?w=1" width: 300px;>
+    </article>
+
+    <article class="amarelo"><h3 style="color:#b88321; font-size: 24px;">Flor Girassól</h4><p>
+     O girassol(Helianthus annuus) é uma flor famosa por seu tom amarelo vibrante e seu comportamento de 
+     heliotropismo — o movimento em que a flor acompanha a trajetória do sol. Na verdade, o que parece 
+     ser uma única flor é uma inflorescência, um conjunto de milhares de flores minúsculas.
+    </p>
+    <img class="figura" src="https://www.hortasbiologicas.pt/wp-content/uploads/2018/01/girassol.jpg" width: 300px;>
+    </article>
+
+    <article class="verde"><h4 style="color:#397524; font-size: 24px;">Flor Suculenta</h4><p>
+     Suculentas são plantas que armazenam água em suas folhas, caules ou raízes, tornando-as extremamente 
+     resistentes e ideais para interiores. Elas apagam pouca rega, solo bem drenado 
+     (geralmente misturado com areia ou perlita) e boa luminosidade.
+    </p>
+    <img class="figura" src="https://rosadepedrasc.com.br/wp-content/uploads/2025/10/15337872805-65a470581d6f5fb8b537e08f.jpeg" width: 300px;>
+    </article>
+
+    <article class="azul"><h5 style="color:#125272; font-size: 24px;">Flor Erva-escorpião</h5><p>
+     O termo "erva-escorpião" refere-se aplantas de inflorescências curvadas em forma de cauda de 
+     escorpião. Geralmente, designa o gênero Phacelia(ou facélia) ou o Heliotropium indicum 
+     (também chamado de fedegoso ou cravo-de-anum).
+    </p>
+    <img class="figura" src="https://www.floresefolhagens.com.br/wp-content/uploads/2015/04/miosotis-myosotis-sylvatica-1.jpg" width: 300px;>
+    </article>
+
+    <article class="roxo"><h6 style="color:#4b1b6c; font-size: 24px;">Flor Violeta</h6><p>
+     A violeta(Saintpaulia ionantha) é uma das plantas de interior mais populares do Brasil. 
+     Conhecida por suas delicadas flores coloridas e folhas aveludadas, elasimboliza a modéstia, 
+     a lealdade e a pureza de sentimentos.
+    </p>
+    <img class="figura" src="https://floreseplantasok.com.br/wp-content/uploads/2025/09/4-7-1024x683.webp" width: 300px;>
+    </article>
+
+    <article class="majenta"><h7 style="color:#8c1676; font-size: 24px;">Flor Gerânio-real</h7><p>
+     O Gerânio-real, cientificamente conhecido como Pelargonium grandiflorum ,é uma planta ornamental muito 
+     valorizada por suas flores grandes e vistas em formato de trombeta. Nativa da África do Sul, 
+     floresce principalmente na primavera e no verão, adaptando-se muito bem ao clima do Brasil quando 
+     cultivada sob sol pleno.
+    </p>
+    <img class="figura" src="https://thumbs.dreamstime.com/b/un-ramo-de-flores-pelargonio-con-doble-balc%C3%B3n-flor-pelargonium-morado-brillante-sobre-objeto-fondo-blanco-aislado-281657752.jpg" width: 300px;>
+    </article>
+
+    <article class="rosa"><h8 style="color:rgb(167, 36, 84); font-size: 24px;">Flor Túlipa</h8><p>
+     A tulipa é uma flor elegante originária da Ásia Central, famosa mundialmente por sua grande variedade 
+     de cores e vistas. Historicamente associada à Holanda(após a famosa "Tulipomania" do século XVI), 
+     ela simboliza o amor perfeito, a beleza e as borboletas.
+    </p>
+    <img class="figura" src="https://i.pinimg.com/originals/0c/84/17/0c8417731f1b64546e615ffaa13cfbb1.jpg" width: 300px;>
+    </article>
+
+    <article class="branco"><h8 style="color:rgb(196, 187, 158); font-size: 24px;">Flor Orquídea</h8><p>
+     Como são plantas da família Orchidaceae, conhecidas por sua sofisticação e variedade de formas e núcleos. 
+     Populares na decoração e como presentes, elas simbolizam amor, pureza e beleza. A espécie mais comum 
+     para cultivo em ambientes internos é a Phalaenopsis.
+    </p>
+    <img class="figura" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh0SYIGoP6NOlZidVS4M4M0thw_AafRHY8C_tDodfxGQ&s" width: 300px;>
+    </article>
+
+      </main>
+
+    <footer>
+      <p>Trabalho de HTML da Sofia Araújo Piton.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
